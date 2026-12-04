@@ -1,4 +1,4 @@
-****download**** at ```96-build.vercel.app```
+**#Download#** at ```96-build.vercel.app```
 
 
 **With keyboard shortcuts, a launcher, themes, and a status bar, Project 96 is a temporary, customizable tiling window manager for Windows 10 and 11 that arranges application windows into workspaces and layouts.**
