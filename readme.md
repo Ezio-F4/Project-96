@@ -1,138 +1,104 @@
 <div align="center"><br>PROJECT 96
 
-WINDOWS, WITH A DIFFERENT PERSPECTIVE.
+A BETTER DESKTOP EXPERIENCE.
 
-A cleaner, more refined approach to the Windows desktop experience.
+A temporary, customizable tiling window manager for Windows 10 and 11.
 
 <br><a href="https://96-build.vercel.app">
-<img src="https://img.shields.io/badge/WEBSITE-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Website">
-</a>
-<a href="https://github.com/Ezio-F4/hyprwin">
-<img src="https://img.shields.io/badge/SOURCE_CODE-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Source code">
+<img src="https://img.shields.io/badge/↗_DOWNLOAD-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Download">
 </a>
 <a href="https://96-build.vercel.app">
-<img src="https://img.shields.io/badge/DOWNLOAD-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Download">
+<img src="https://img.shields.io/badge/VISIT_WEBSITE-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Website">
+</a>
+<a href="https://github.com/Ezio-F4/hyprwin">
+<img src="https://img.shields.io/badge/SOURCE_CODE-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Source">
 </a><br><br>
 
-"WINDOWS 10 / 11"   "PYTHON"   "TILING WINDOW MANAGER"
+<sub>WINDOWS 10   /   WINDOWS 11   /   PYTHON</sub>
 
-<br>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+<br><br>
 
-</div>01 — INTRODUCTION
+</div>---
 
-A different perspective on Windows.
+<div align="center">BUILT AROUND YOUR WORKFLOW.
 
-Project 96 brings the calm, structured workflow of Linux tiling window managers to Windows.
+</div><table>
+<tr>
+<td align="center" width="33%">01
 
-It runs alongside your existing desktop, organizing application windows into layouts and workspaces while remaining temporary and customizable.
+TILING
 
-PROJECT 96
-│
+Automatic window organization.
 
-├── Window Management
+</td>
+<td align="center" width="33%">02
 
-├── Application Launcher
+WORKSPACES
 
-├── Workspace System
+Separate your workflow.
 
-├── Layout Engine
+</td>
+<td align="center" width="33%">03
 
-├── Custom Themes
+CUSTOMIZATION
 
-├── Status Bar
+Make it your own.
 
-├── Animation System
-
-└── Configuration
-
-<div align="center"><a href="https://96-build.vercel.app">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT_96-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Explore Project 96">
-</a></div>---
-
-02 — FEATURES
+</td>
+</tr>
+</table>/ THE EXPERIENCE
 
 <table>
 <tr>
-<td width="50%">01. Tiling
+<td width="50%">WINDOW MANAGER
 
-Windows automatically arrange themselves into structured layouts.
-
-</td>
-<td width="50%">02. Workspaces
-
-Separate your applications into independent workspaces.
+Control your windows with intuitive keyboard shortcuts and customizable layouts.
 
 </td>
-</tr>
-<tr>
-<td>03. Launcher
+<td width="50%">APPLICATION LAUNCHER
 
-Open applications and windows using your keyboard.
-
-</td>
-<td>04. Themes
-
-Eleven built-in themes, custom themes and color overrides.
+Find and launch applications without interrupting your workflow.
 
 </td>
 </tr>
 <tr>
-<td>05. Status Bar
+<td>THEME ENGINE
 
-Display workspaces, layout, CPU, RAM, battery and clock.
+Switch between different visual themes.
 
 </td>
-<td>06. Animations
+<td>STATUS BAR
 
-Smooth transitions with customizable animation settings.
+Keep useful desktop information accessible.
 
 </td>
 </tr>
 <tr>
-<td>07. Window Rules
+<td>CONFIGURATION
 
-Customize application behavior using window rules.
+Edit your settings and reload them instantly.
 
 </td>
-<td>08. Configuration
+<td>ANIMATIONS
 
-Edit your JSON configuration and reload it instantly.
+Control the motion and feel of your desktop.
 
 </td>
 </tr>
 </table>---
 
-03 — DESKTOP EXPERIENCE
+<div align="center">/ GET STARTED
 
-Everything in its place.
+<a href="https://96-build.vercel.app">
+<img src="https://img.shields.io/badge/DOWNLOAD_PROJECT_96-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Download Project 96">
+</a><br><sub>AVAILABLE FOR WINDOWS 10 AND 11</sub>
 
-┌──────────────────────────────────────────────┐
-│  PROJECT 96                         MONO     │
-├──────────────────────┬───────────────────────┤
-│                      │                       │
-│                      │                       │
-│       TERMINAL       │        BROWSER        │
-│                      │                       │
-│                      │                       │
-├──────────────────────┼───────────────────────┤
-│                      │                       │
-│       EDITOR         │         FILES         │
-│                      │                       │
-│                      │                       │
-├──────────────────────┴───────────────────────┤
-│  1    2    3    4    5       DWINDLE   18:42 │
-└──────────────────────────────────────────────┘
+</div>---
 
-<sub>Illustrative desktop layout — not an actual screenshot.</sub>
-
----
-
-04 — KEYBOARD SHORTCUTS
-
-Your hands stay on the keys.
+/ KEYBOARD SHORTCUTS
 
 <details>
-<summary><b>WINDOW MANAGEMENT</b></summary>KEYBINDING| ACTION
+<summary><b>01 — WINDOW MANAGEMENT</b></summary>Shortcut| Action
 "Alt + Enter"| Open terminal
 "Alt + Q"| Close focused window
 "Alt + V"| Toggle floating mode
@@ -140,30 +106,30 @@ Your hands stay on the keys.
 "Alt + Shift + Enter"| Promote focused window
 
 </details><details>
-<summary><b>NAVIGATION</b></summary>KEYBINDING| ACTION
+<summary><b>02 — NAVIGATION</b></summary>Shortcut| Action
 "Alt + H / K"| Focus previous window
 "Alt + J / L"| Focus next window
-"Alt + Shift + H / K"| Swap with previous window
-"Alt + Shift + J / L"| Swap with next window
+"Alt + Shift + H / K"| Swap previous
+"Alt + Shift + J / L"| Swap next
 
 </details><details>
-<summary><b>LAYOUT CONTROLS</b></summary>KEYBINDING| ACTION
-"Alt + Left"| Shrink layout split
-"Alt + Right"| Grow layout split
+<summary><b>03 — LAYOUTS</b></summary>Shortcut| Action
+"Alt + Left"| Shrink split
+"Alt + Right"| Grow split
 "Alt + T"| Cycle layout
 "Alt + Shift + G"| Toggle gaps
 
 </details><details>
-<summary><b>WORKSPACES</b></summary>KEYBINDING| ACTION
-"Alt + 1" – "5"| Switch workspace
-"Alt + Shift + 1" – "5"| Move window to workspace
+<summary><b>04 — WORKSPACES</b></summary>Shortcut| Action
+"Alt + 1–5"| Switch workspace
+"Alt + Shift + 1–5"| Move window
 "Alt + Ctrl + Left"| Previous workspace
 "Alt + Ctrl + Right"| Next workspace
-"Alt + Ctrl + Shift + Left"| Move window to previous workspace
-"Alt + Ctrl + Shift + Right"| Move window to next workspace
+"Alt + Ctrl + Shift + Left"| Move to previous workspace
+"Alt + Ctrl + Shift + Right"| Move to next workspace
 
 </details><details>
-<summary><b>SYSTEM & APPEARANCE</b></summary>KEYBINDING| ACTION
+<summary><b>05 — SYSTEM</b></summary>Shortcut| Action
 "Alt + Shift + Space"| Open launcher
 "Alt + Shift + T"| Cycle theme
 "Alt + Shift + B"| Toggle status bar
@@ -171,70 +137,18 @@ Your hands stay on the keys.
 "Alt + Shift + C"| Edit configuration
 "Alt + Shift + R"| Reload configuration
 "Alt + Shift + S"| Open settings
-"Alt + Shift + E"| Quit Project 96
+"Alt + Shift + E"| Quit
 
 </details>---
 
-05 — DOWNLOAD
-
-<div align="center">GET PROJECT 96.
-
-Everything you need to get started.
-
-<br><a href="https://96-build.vercel.app">
-<img src="https://img.shields.io/badge/OPEN_DOWNLOAD_PAGE-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Open download page">
-</a><br><br>
-
-"WINDOWS 10"   /   "WINDOWS 11"   /   "X64"
-
-</div>---
-
-06 — OPEN SOURCE
-
-Built in the open.
-
-Project 96 is publicly available on GitHub.
-
-<table>
-<tr>
-<td>LANGUAGE
-
-Python
-
-</td>
-<td>DEPENDENCIES
-
-Standard library
-
-</td>
-<td>PLATFORM
-
-Windows
-
-</td>
-</tr>
-</table><div align="center"><a href="https://github.com/Ezio-F4/hyprwin">
-<img src="https://img.shields.io/badge/VIEW_SOURCE-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="View source">
-</a>
-<a href="https://github.com/Ezio-F4/hyprwin/issues">
-<img src="https://img.shields.io/badge/REPORT_ISSUE-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Report issue">
-</a>
-<a href="https://github.com/Ezio-F4/hyprwin/stargazers">
-<img src="https://img.shields.io/badge/STAR_PROJECT-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Star project">
-</a></div>---
-
-<div align="center"><br>PROJECT 96
+<div align="center">PROJECT 96
 
 YOUR DESKTOP. YOUR RULES.
 
-<a href="https://96-build.vercel.app">WEBSITE</a>
-  /  
-<a href="https://github.com/Ezio-F4/hyprwin">GITHUB</a>
-  /  
-<a href="https://96-build.vercel.app">DOWNLOAD</a>
+<a href="https://96-build.vercel.app">
+<img src="https://img.shields.io/badge/GET_PROJECT_96-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Get Project 96">
+</a><br><br>
 
-<br><br>
+<sub>WEBSITE · DOCUMENTATION · DOWNLOAD</sub>
 
-<sub>PROJECT 96 © 2026</sub>
-
-<br></div>
+</div>
