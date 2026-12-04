@@ -1,61 +1,117 @@
-**#Download#** at ```96-build.vercel.app```
+<div align="center">PROJECT 96
 
+A better way to use Windows.
 
-**With keyboard shortcuts, a launcher, themes, and a status bar, Project 96 is a temporary, customizable tiling window manager for Windows 10 and 11 that arranges application windows into workspaces and layouts.**
+A Hyprland-inspired, customizable tiling window manager for Windows 10 and 11.
 
-Hyprwin keyboard shortcuts:
+" DOWNLOAD " (https://96-build.vercel.app)
 
-```Alt+Enter``` — Open terminal
+<br>"WINDOWS 10 / 11" · "PYTHON" · "OPEN SOURCE"
 
-```Alt+Shift+Space``` — Open app launcher
+---
 
-```Alt+Q``` — Close focused window
+"Preview" (assets/preview.png)
 
-```Alt+V``` — Toggle floating mode
+</div>01 / FEATURES
 
-```Alt+F``` — Toggle fullscreen
+- Tiling window management
+- Keyboard-driven navigation
+- Built-in application launcher
+- Customizable themes
+- Multiple workspaces
+- Dynamic window layouts
+- Custom status bar
+- Floating and fullscreen modes
+- Configurable keyboard shortcuts
+- Live configuration reloading
 
-```Alt+H``` or ```Alt+K``` — Focus previous window
+02 / DOWNLOAD
 
-```Alt+J``` or ```Alt+L``` — Focus next window
+Get Project 96
 
-```Alt+Shift+H``` or ```Alt+Shift+K``` — Swap with previous window
+Download the latest version and start customizing your Windows desktop.
 
-```Alt+Shift+J``` or ```Alt+Shift+L``` — Swap with next window
+" Download Project 96 →" (https://96-build.vercel.app)
 
-```Alt+Left``` — Shrink layout split
+03 / KEYBOARD SHORTCUTS
 
-```Alt+Right``` — Grow layout split
+Window Management
 
-```Alt+T``` — Cycle layout
+Shortcut| Action
+"Alt + Enter"| Open terminal
+"Alt + Q"| Close focused window
+"Alt + V"| Toggle floating mode
+"Alt + F"| Toggle fullscreen
+"Alt + Shift + Enter"| Promote focused window
 
-```Alt+Shift+T``` — Cycle theme
+Navigation
 
-```Alt+Shift+C``` — Edit configuration
+Shortcut| Action
+"Alt + H" / "K"| Focus previous window
+"Alt + J" / "L"| Focus next window
+"Alt + Shift + H" / "K"| Swap with previous window
+"Alt + Shift + J" / "L"| Swap with next window
 
-```Alt+Shift+R``` — Reload configuration
+Layouts
 
-```Alt+Shift+E``` — Quit Hyprwin
+Shortcut| Action
+"Alt + Left"| Shrink layout split
+"Alt + Right"| Grow layout split
+"Alt + T"| Cycle layout
+"Alt + Shift + G"| Toggle gaps
 
-```Alt+Shift+B``` — Toggle status bar
+Workspaces
 
-```Alt+Shift+G``` — Toggle gaps
+Shortcut| Action
+"Alt + 1" – "5"| Switch workspace
+"Alt + Shift + 1" – "5"| Move window to workspace
+"Alt + Ctrl + Left"| Previous workspace
+"Alt + Ctrl + Right"| Next workspace
+"Alt + Ctrl + Shift + Left"| Move window to previous workspace
+"Alt + Ctrl + Shift + Right"| Move window to next workspace
 
-```Alt+Shift+S``` — Open settings
+System
 
-```Alt+Shift+A``` — Toggle animations
+Shortcut| Action
+"Alt + Shift + Space"| Open app launcher
+"Alt + Shift + T"| Cycle theme
+"Alt + Shift + B"| Toggle status bar
+"Alt + Shift + A"| Toggle animations
+"Alt + Shift + S"| Open settings
+"Alt + Shift + C"| Edit configuration
+"Alt + Shift + R"| Reload configuration
+"Alt + Shift + E"| Quit Project 96
 
-```Alt+Shift+Enter``` — Promote focused window
+04 / SCREENSHOTS
 
-```Alt+Ctrl+Left``` — Switch to previous workspace
+<div align="center">Desktop| Launcher
+"Desktop" (assets/preview.png)| "Launcher" (assets/launcher.png)
 
-```Alt+Ctrl+Right``` — Switch to next workspace
+Settings| Themes
+"Settings" (assets/settings.png)| "Themes" (assets/themes.png)
 
-```Alt+Ctrl+Shift+Left``` — Send window to previous workspace
+</div>05 / CONFIGURATION
 
-```Alt+Ctrl+Shift+Right``` — Send window to next workspace
+Project 96 provides customizable settings for your desktop environment.
 
-```Alt+1``` through ```Alt+5``` — Switch to workspace 1–5
+- Window layouts
+- Theme selection
+- Status bar visibility
+- Window gaps
+- Animations
+- Keyboard shortcuts
 
-```Alt+Shift+1``` through ```Alt+Shift+5``` — Send focused window to workspace 1–5
+06 / REQUIREMENTS
 
+- Windows 10 or Windows 11
+- Python (if running from source)
+
+---
+
+<div align="center">PROJECT 96
+
+"BUILT FOR WINDOWS."
+
+" WEBSITE " (https://96-build.vercel.app)
+
+</div>
