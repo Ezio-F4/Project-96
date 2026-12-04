@@ -28,13 +28,21 @@ It runs alongside your existing desktop, organizing application windows into lay
 
 PROJECT 96
 │
+
 ├── Window Management
+
 ├── Application Launcher
+
 ├── Workspace System
+
 ├── Layout Engine
+
 ├── Custom Themes
+
 ├── Status Bar
+
 ├── Animation System
+
 └── Configuration
 
 <div align="center"><a href="https://96-build.vercel.app">
