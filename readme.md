@@ -118,43 +118,65 @@ Workspace navigation| Switch and move between workspaces
 <details>
 <summary><b>01 &nbsp; WINDOW MANAGEMENT</b> <code>5 SHORTCUTS</code></summary><br>KEYBINDING| ACTION
 <kbd>ALT</kbd> + <kbd>ENTER</kbd>| Open terminal
+  
 <kbd>ALT</kbd> + <kbd>Q</kbd>| Close focused window
+
 <kbd>ALT</kbd> + <kbd>V</kbd>| Toggle floating mode
+
 <kbd>ALT</kbd> + <kbd>F</kbd>| Toggle fullscreen
+
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ENTER</kbd>| Promote focused window
 
 </details><details>
 <summary><b>02 &nbsp; NAVIGATION</b> <code>4 SHORTCUTS</code></summary><br>KEYBINDING| ACTION
 <kbd>ALT</kbd> + <kbd>H</kbd> / <kbd>K</kbd>| Focus previous window
+  
 <kbd>ALT</kbd> + <kbd>J</kbd> / <kbd>L</kbd>| Focus next window
+
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>H</kbd> / <kbd>K</kbd>| Swap with previous
+
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>J</kbd> / <kbd>L</kbd>| Swap with next
 
 </details><details>
 <summary><b>03 &nbsp; LAYOUT CONTROLS</b> <code>4 SHORTCUTS</code></summary><br>KEYBINDING| ACTION
 <kbd>ALT</kbd> + <kbd>LEFT</kbd>| Shrink layout split
+  
 <kbd>ALT</kbd> + <kbd>RIGHT</kbd>| Grow layout split
+
 <kbd>ALT</kbd> + <kbd>T</kbd>| Cycle layout
+
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>G</kbd>| Toggle gaps
 
 </details><details>
 <summary><b>04 &nbsp; WORKSPACES</b> <code>6 SHORTCUTS</code></summary><br>KEYBINDING| ACTION
 <kbd>ALT</kbd> + <kbd>1–5</kbd>| Switch workspace
+  
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>1–5</kbd>| Move window to workspace
+
 <kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>LEFT</kbd>| Previous workspace
+
 <kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>RIGHT</kbd>| Next workspace
+
 <kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>LEFT</kbd>| Move to previous workspace
+
 <kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>RIGHT</kbd>| Move to next workspace
 
 </details><details>
 <summary><b>05 &nbsp; SYSTEM & APPEARANCE</b> <code>8 SHORTCUTS</code></summary><br>KEYBINDING| ACTION
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>SPACE</kbd>| Open app launcher
+  
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>T</kbd>| Cycle theme
+
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd>| Toggle status bar
+
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>A</kbd>| Toggle animations
+
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>C</kbd>| Edit configuration
+
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>R</kbd>| Reload configuration
+
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>S</kbd>| Open settings
+
 <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>E</kbd>| Quit Project 96
 
 </details>---
