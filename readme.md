@@ -1,70 +1,90 @@
-<div align="center">PROJECT 96
+<div align="center"><img src="assets/logo.png" width="110" alt="Project 96">PROJECT 96
 
-A Hyprland-inspired tiling window manager for Windows.
+A different way to experience Windows.
 
-Windows 10 / 11
+A lightweight, customizable tiling window manager inspired by Hyprland.
 
-"Website" (https://96-build.vercel.app) · "Download" (https://96-build.vercel.app)
+<br><a href="https://96-build.vercel.app">
+  <img src="https://img.shields.io/badge/DOWNLOAD-FFFFFF?style=for-the-badge&logo=windows&logoColor=black&labelColor=FFFFFF" alt="Download">
+</a><br><br>
 
-"Windows" (https://img.shields.io/badge/OS-Windows-FFFFFF?style=flat-square&logo=windows&logoColor=black)
-"Python" (https://img.shields.io/badge/Language-Python-FFFFFF?style=flat-square&logo=python&logoColor=black)
-"Platform" (https://img.shields.io/badge/Platform-Desktop-FFFFFF?style=flat-square)
+<img src="assets/preview.png" width="90%" alt="Project 96 preview"><br>"WINDOWS 10"   /   "WINDOWS 11"   /   "DESKTOP"
 
-<img src="assets/preview.png" width="100%" alt="Project 96 desktop preview"></div>Overview
+</div>---
 
-Project 96 is a temporary, customizable tiling window manager for Windows 10 and 11. It brings a keyboard-driven desktop experience with automatic window organization, workspaces, layouts and customization.
+<div align="center">FEATURES
 
-Features
+</div><table>
+<tr>
+<td width="50%">01 — Window Management
 
-Feature| Description
-Window Management| Automatically arrange application windows
-App Launcher| Launch applications using keyboard shortcuts
-Workspaces| Organize windows across multiple workspaces
-Layouts| Switch between different tiling layouts
-Themes| Customize the desktop appearance
-Status Bar| Toggle a built-in desktop status bar
-Configuration| Edit and reload settings
-Animations| Enable or disable animations
+Automatically organize application windows into layouts.
 
-Installation
+</td>
+<td width="50%">02 — Workspaces
 
-1. Visit the official website.
-2. Download Project 96.
-3. Launch the application.
-4. Start customizing your desktop.
+Switch between multiple desktop workspaces.
 
-<div align="center">" DOWNLOAD PROJECT 96 " (https://96-build.vercel.app)
+</td>
+</tr>
+<tr>
+<td width="50%">03 — App Launcher
 
-</div>Keyboard Shortcuts
+Open applications using keyboard shortcuts.
 
-Windows
+</td>
+<td width="50%">04 — Custom Themes
 
-Shortcut| Action
+Change the appearance of your desktop.
+
+</td>
+</tr>
+<tr>
+<td width="50%">05 — Status Bar
+
+A customizable desktop status bar.
+
+</td>
+<td width="50%">06 — Configuration
+
+Edit settings and reload them instantly.
+
+</td>
+</tr>
+</table>---
+
+<div align="center">KEYBOARD SHORTCUTS
+
+Control your desktop without leaving your keyboard.
+
+</div><details>
+<summary><b>Window Management</b></summary>
+<br>Shortcut| Action
 "Alt + Enter"| Open terminal
 "Alt + Q"| Close focused window
 "Alt + V"| Toggle floating mode
 "Alt + F"| Toggle fullscreen
 "Alt + Shift + Enter"| Promote focused window
 
-Navigation
-
-Shortcut| Action
+</details><details>
+<summary><b>Navigation & Window Switching</b></summary>
+<br>Shortcut| Action
 "Alt + H" / "K"| Focus previous window
 "Alt + J" / "L"| Focus next window
 "Alt + Shift + H" / "K"| Swap with previous window
 "Alt + Shift + J" / "L"| Swap with next window
 
-Layouts
-
-Shortcut| Action
+</details><details>
+<summary><b>Layouts</b></summary>
+<br>Shortcut| Action
 "Alt + Left"| Shrink layout split
 "Alt + Right"| Grow layout split
 "Alt + T"| Cycle layout
 "Alt + Shift + G"| Toggle gaps
 
-Workspaces
-
-Shortcut| Action
+</details><details>
+<summary><b>Workspaces</b></summary>
+<br>Shortcut| Action
 "Alt + 1" – "5"| Switch workspace
 "Alt + Shift + 1" – "5"| Move window to workspace
 "Alt + Ctrl + Left"| Previous workspace
@@ -72,10 +92,10 @@ Shortcut| Action
 "Alt + Ctrl + Shift + Left"| Move window to previous workspace
 "Alt + Ctrl + Shift + Right"| Move window to next workspace
 
-System
-
-Shortcut| Action
-"Alt + Shift + Space"| Open app launcher
+</details><details>
+<summary><b>System & Appearance</b></summary>
+<br>Shortcut| Action
+"Alt + Shift + Space"| Open launcher
 "Alt + Shift + T"| Cycle theme
 "Alt + Shift + B"| Toggle status bar
 "Alt + Shift + A"| Toggle animations
@@ -84,19 +104,24 @@ Shortcut| Action
 "Alt + Shift + S"| Open settings
 "Alt + Shift + E"| Quit Project 96
 
-Screenshots
+</details>---
 
-<div align="center"><img src="assets/launcher.png" width="49%" alt="Application launcher">
-<img src="assets/settings.png" width="49%" alt="Settings"><img src="assets/statusbar.png" width="49%" alt="Status bar">
-<img src="assets/themes.png" width="49%" alt="Themes"></div>Requirements
+<div align="center">GALLERY
 
-- Windows 10 or Windows 11
-- Python (when running from source)
+<img src="assets/launcher.png" width="80%" alt="Launcher"><br><br>
 
----
+<img src="assets/settings.png" width="80%" alt="Settings"><br><br>
 
-<div align="center">PROJECT 96
+<img src="assets/statusbar.png" width="80%" alt="Status bar"></div>---
 
-"Website" (https://96-build.vercel.app) · "Download" (https://96-build.vercel.app)
+<div align="center">GET PROJECT 96
+
+Your desktop. Your rules.
+
+<a href="https://96-build.vercel.app">
+  <img src="https://img.shields.io/badge/GET_PROJECT_96-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Get Project 96">
+</a><br><br>
+
+<sub>PROJECT 96 · BUILT FOR WINDOWS</sub>
 
 </div>
