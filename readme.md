@@ -1,65 +1,68 @@
-<div align="center"><img src="assets/logo.png" width="110" alt="Project 96">PROJECT 96
+<div align="center"><br>P R O J E C T  9 6
 
-A different way to experience Windows.
+A NEW WAY TO USE WINDOWS.
 
-A lightweight, customizable tiling window manager inspired by Hyprland.
+A temporary, customizable tiling window manager for Windows 10 and 11.
 
-<br><a href="https://96-build.vercel.app">
-  <img src="https://img.shields.io/badge/DOWNLOAD-FFFFFF?style=for-the-badge&logo=windows&logoColor=black&labelColor=FFFFFF" alt="Download">
-</a><br><br>
+<br><a href="https://96-build.vercel.app"><b>DOWNLOAD PROJECT 96 →</b></a>
 
-<img src="assets/preview.png" width="90%" alt="Project 96 preview"><br>"WINDOWS 10"   /   "WINDOWS 11"   /   "DESKTOP"
+<br><br>
 
-</div>---
+"WINDOWS 10 / 11"   "TILING WM"   "KEYBOARD FIRST"
 
-<div align="center">FEATURES
+<br>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-</div><table>
+</div>01. INTRODUCTION
+
+Project 96 transforms the way you interact with your Windows desktop.
+
+Inspired by modern tiling window managers, it introduces structured layouts, keyboard-driven navigation, customizable themes and multiple workspaces.
+
+No complicated setup. Just a different desktop experience.
+
+02. WHAT'S INCLUDED
+
+<table>
 <tr>
-<td width="50%">01 — Window Management
+<td width="50%">[01] WINDOW MANAGEMENT
 
-Automatically organize application windows into layouts.
+Organize application windows automatically.
 
 </td>
-<td width="50%">02 — Workspaces
+<td width="50%">[02] APP LAUNCHER
 
-Switch between multiple desktop workspaces.
+Launch applications directly from your keyboard.
 
 </td>
 </tr>
 <tr>
-<td width="50%">03 — App Launcher
+<td>[03] WORKSPACES
 
-Open applications using keyboard shortcuts.
+Move between independent desktop spaces.
 
 </td>
-<td width="50%">04 — Custom Themes
+<td>[04] CUSTOM THEMES
 
-Change the appearance of your desktop.
+Change the visual appearance of your environment.
 
 </td>
 </tr>
 <tr>
-<td width="50%">05 — Status Bar
+<td>[05] STATUS BAR
 
-A customizable desktop status bar.
+A customizable desktop information bar.
 
 </td>
-<td width="50%">06 — Configuration
+<td>[06] CONFIGURATION
 
-Edit settings and reload them instantly.
+Edit settings and reload your configuration.
 
 </td>
 </tr>
-</table>---
+</table>03. KEYBOARD SHORTCUTS
 
-<div align="center">KEYBOARD SHORTCUTS
-
-Control your desktop without leaving your keyboard.
-
-</div><details>
-<summary><b>Window Management</b></summary>
-<br>Shortcut| Action
+<details open>
+<summary><b>WINDOW MANAGEMENT</b></summary>KEYBINDING| DESCRIPTION
 "Alt + Enter"| Open terminal
 "Alt + Q"| Close focused window
 "Alt + V"| Toggle floating mode
@@ -67,24 +70,21 @@ Control your desktop without leaving your keyboard.
 "Alt + Shift + Enter"| Promote focused window
 
 </details><details>
-<summary><b>Navigation & Window Switching</b></summary>
-<br>Shortcut| Action
+<summary><b>NAVIGATION</b></summary>KEYBINDING| DESCRIPTION
 "Alt + H" / "K"| Focus previous window
 "Alt + J" / "L"| Focus next window
 "Alt + Shift + H" / "K"| Swap with previous window
 "Alt + Shift + J" / "L"| Swap with next window
 
 </details><details>
-<summary><b>Layouts</b></summary>
-<br>Shortcut| Action
+<summary><b>LAYOUT CONTROL</b></summary>KEYBINDING| DESCRIPTION
 "Alt + Left"| Shrink layout split
 "Alt + Right"| Grow layout split
 "Alt + T"| Cycle layout
 "Alt + Shift + G"| Toggle gaps
 
 </details><details>
-<summary><b>Workspaces</b></summary>
-<br>Shortcut| Action
+<summary><b>WORKSPACES</b></summary>KEYBINDING| DESCRIPTION
 "Alt + 1" – "5"| Switch workspace
 "Alt + Shift + 1" – "5"| Move window to workspace
 "Alt + Ctrl + Left"| Previous workspace
@@ -93,9 +93,8 @@ Control your desktop without leaving your keyboard.
 "Alt + Ctrl + Shift + Right"| Move window to next workspace
 
 </details><details>
-<summary><b>System & Appearance</b></summary>
-<br>Shortcut| Action
-"Alt + Shift + Space"| Open launcher
+<summary><b>SYSTEM & APPEARANCE</b></summary>KEYBINDING| DESCRIPTION
+"Alt + Shift + Space"| Open app launcher
 "Alt + Shift + T"| Cycle theme
 "Alt + Shift + B"| Toggle status bar
 "Alt + Shift + A"| Toggle animations
@@ -104,24 +103,36 @@ Control your desktop without leaving your keyboard.
 "Alt + Shift + S"| Open settings
 "Alt + Shift + E"| Quit Project 96
 
-</details>---
+</details>04. CUSTOMIZATION
 
-<div align="center">GALLERY
+Make the desktop yours.
 
-<img src="assets/launcher.png" width="80%" alt="Launcher"><br><br>
+- Custom themes
+- Adjustable window gaps
+- Multiple layouts
+- Configurable workspaces
+- Animation controls
+- Editable configuration
 
-<img src="assets/settings.png" width="80%" alt="Settings"><br><br>
+05. INSTALLATION
 
-<img src="assets/statusbar.png" width="80%" alt="Status bar"></div>---
+Getting started is simple.
 
-<div align="center">GET PROJECT 96
+1. Open the official Project 96 website.
+2. Download the application.
+3. Launch Project 96.
+4. Start using your new desktop environment.
+
+<div align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+READY TO CHANGE YOUR DESKTOP?
+
+<a href="https://96-build.vercel.app"><b>DOWNLOAD PROJECT 96 →</b></a>
+
+<br><br>
+
+"PROJECT 96"   /   "WINDOWS DESKTOP"
 
 Your desktop. Your rules.
-
-<a href="https://96-build.vercel.app">
-  <img src="https://img.shields.io/badge/GET_PROJECT_96-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Get Project 96">
-</a><br><br>
-
-<sub>PROJECT 96 · BUILT FOR WINDOWS</sub>
 
 </div>
