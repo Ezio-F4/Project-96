@@ -1,154 +1,183 @@
-<div align="center"><br>PROJECT 96
+04 — KEYBOARD SHORTCUTS
 
-A BETTER DESKTOP EXPERIENCE.
+<sub>KEYBOARD-FIRST CONTROL SYSTEM · 30+ KEYBINDINGS</sub>
 
-A temporary, customizable tiling window manager for Windows 10 and 11.
-
-<br><a href="https://96-build.vercel.app">
-<img src="https://img.shields.io/badge/↗_DOWNLOAD-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Download">
-</a>
-<a href="https://96-build.vercel.app">
-<img src="https://img.shields.io/badge/VISIT_WEBSITE-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Website">
-</a>
-<a href="https://github.com/Ezio-F4/hyprwin">
-<img src="https://img.shields.io/badge/SOURCE_CODE-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Source">
-</a><br><br>
-
-<sub>WINDOWS 10   /   WINDOWS 11   /   PYTHON</sub>
-
-<br><br>
-
-</div>---
-
-<div align="center">BUILT AROUND YOUR WORKFLOW.
-
-</div><table>
-<tr>
-<td align="center" width="33%">01
-
-TILING
-
-Automatic window organization.
-
-</td>
-<td align="center" width="33%">02
-
-WORKSPACES
-
-Separate your workflow.
-
-</td>
-<td align="center" width="33%">03
-
-CUSTOMIZATION
-
-Make it your own.
-
-</td>
-</tr>
-</table>/ THE EXPERIENCE
+WINDOW MANAGEMENT
 
 <table>
 <tr>
-<td width="50%">WINDOW MANAGER
+<td width="50%" valign="top">OPEN TERMINAL
 
-Control your windows with intuitive keyboard shortcuts and customizable layouts.
+<kbd>ALT</kbd> + <kbd>ENTER</kbd>
 
 </td>
+<td width="50%" valign="top">CLOSE WINDOW
+
+<kbd>ALT</kbd> + <kbd>Q</kbd>
+
+</td>
+</tr>
+<tr>
+<td>FLOATING MODE
+
+<kbd>ALT</kbd> + <kbd>V</kbd>
+
+</td>
+<td>FULLSCREEN
+
+<kbd>ALT</kbd> + <kbd>F</kbd>
+
+</td>
+</tr>
+<tr>
+<td colspan="2">PROMOTE FOCUSED WINDOW
+
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>ENTER</kbd>
+
+</td>
+</tr>
+</table>NAVIGATION
+
+<table>
+<tr>
+<td width="50%">PREVIOUS WINDOW
+
+<kbd>ALT</kbd> + <kbd>H</kbd> / <kbd>K</kbd>
+
+</td>
+<td width="50%">NEXT WINDOW
+
+<kbd>ALT</kbd> + <kbd>J</kbd> / <kbd>L</kbd>
+
+</td>
+</tr>
+<tr>
+<td>SWAP PREVIOUS
+
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>H</kbd> / <kbd>K</kbd>
+
+</td>
+<td>SWAP NEXT
+
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>J</kbd> / <kbd>L</kbd>
+
+</td>
+</tr>
+</table>LAYOUT CONTROL
+
+<table>
+<tr>
+<td width="50%">SHRINK SPLIT
+
+<kbd>ALT</kbd> + <kbd>←</kbd>
+
+</td>
+<td width="50%">GROW SPLIT
+
+<kbd>ALT</kbd> + <kbd>→</kbd>
+
+</td>
+</tr>
+<tr>
+<td>CYCLE LAYOUT
+
+<kbd>ALT</kbd> + <kbd>T</kbd>
+
+</td>
+<td>TOGGLE GAPS
+
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>G</kbd>
+
+</td>
+</tr>
+</table>WORKSPACES
+
+<table>
+<tr>
+<td width="50%">SWITCH WORKSPACE
+
+<kbd>ALT</kbd> + <kbd>1–5</kbd>
+
+</td>
+<td width="50%">MOVE WINDOW
+
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>1–5</kbd>
+
+</td>
+</tr>
+<tr>
+<td>PREVIOUS WORKSPACE
+
+<kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>←</kbd>
+
+</td>
+<td>NEXT WORKSPACE
+
+<kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>→</kbd>
+
+</td>
+</tr>
+<tr>
+<td>MOVE TO PREVIOUS
+
+<kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>←</kbd>
+
+</td>
+<td>MOVE TO NEXT
+
+<kbd>ALT</kbd> + <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>→</kbd>
+
+</td>
+</tr>
+</table>SYSTEM & APPEARANCE
+
+<table>
+<tr>
 <td width="50%">APPLICATION LAUNCHER
 
-Find and launch applications without interrupting your workflow.
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>SPACE</kbd>
+
+</td>
+<td width="50%">CYCLE THEME
+
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>T</kbd>
 
 </td>
 </tr>
 <tr>
-<td>THEME ENGINE
-
-Switch between different visual themes.
-
-</td>
 <td>STATUS BAR
 
-Keep useful desktop information accessible.
-
-</td>
-</tr>
-<tr>
-<td>CONFIGURATION
-
-Edit your settings and reload them instantly.
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd>
 
 </td>
 <td>ANIMATIONS
 
-Control the motion and feel of your desktop.
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>A</kbd>
 
 </td>
 </tr>
-</table>---
+<tr>
+<td>EDIT CONFIGURATION
 
-<div align="center">/ GET STARTED
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>C</kbd>
 
-<a href="https://96-build.vercel.app">
-<img src="https://img.shields.io/badge/DOWNLOAD_PROJECT_96-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Download Project 96">
-</a><br><sub>AVAILABLE FOR WINDOWS 10 AND 11</sub>
+</td>
+<td>RELOAD CONFIGURATION
 
-</div>---
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>R</kbd>
 
-/ KEYBOARD SHORTCUTS
+</td>
+</tr>
+<tr>
+<td>OPEN SETTINGS
 
-<details>
-<summary><b>01 — WINDOW MANAGEMENT</b></summary>Shortcut| Action
-"Alt + Enter"| Open terminal
-"Alt + Q"| Close focused window
-"Alt + V"| Toggle floating mode
-"Alt + F"| Toggle fullscreen
-"Alt + Shift + Enter"| Promote focused window
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>S</kbd>
 
-</details><details>
-<summary><b>02 — NAVIGATION</b></summary>Shortcut| Action
-"Alt + H / K"| Focus previous window
-"Alt + J / L"| Focus next window
-"Alt + Shift + H / K"| Swap previous
-"Alt + Shift + J / L"| Swap next
+</td>
+<td>QUIT PROJECT 96
 
-</details><details>
-<summary><b>03 — LAYOUTS</b></summary>Shortcut| Action
-"Alt + Left"| Shrink split
-"Alt + Right"| Grow split
-"Alt + T"| Cycle layout
-"Alt + Shift + G"| Toggle gaps
+<kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>E</kbd>
 
-</details><details>
-<summary><b>04 — WORKSPACES</b></summary>Shortcut| Action
-"Alt + 1–5"| Switch workspace
-"Alt + Shift + 1–5"| Move window
-"Alt + Ctrl + Left"| Previous workspace
-"Alt + Ctrl + Right"| Next workspace
-"Alt + Ctrl + Shift + Left"| Move to previous workspace
-"Alt + Ctrl + Shift + Right"| Move to next workspace
-
-</details><details>
-<summary><b>05 — SYSTEM</b></summary>Shortcut| Action
-"Alt + Shift + Space"| Open launcher
-"Alt + Shift + T"| Cycle theme
-"Alt + Shift + B"| Toggle status bar
-"Alt + Shift + A"| Toggle animations
-"Alt + Shift + C"| Edit configuration
-"Alt + Shift + R"| Reload configuration
-"Alt + Shift + S"| Open settings
-"Alt + Shift + E"| Quit
-
-</details>---
-
-<div align="center">PROJECT 96
-
-YOUR DESKTOP. YOUR RULES.
-
-<a href="https://96-build.vercel.app">
-<img src="https://img.shields.io/badge/GET_PROJECT_96-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" alt="Get Project 96">
-</a><br><br>
-
-<sub>WEBSITE · DOCUMENTATION · DOWNLOAD</sub>
-
-</div>
+</td>
+</tr>
+</table>
